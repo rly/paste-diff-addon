@@ -63,3 +63,7 @@ The last 20 texts are listed under **History**, newest first. **Use again** puts
 ## Test
 
 Run `node --test`. The tests use a simulated document and a simulated side panel, not Google Docs.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
