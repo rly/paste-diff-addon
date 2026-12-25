@@ -1,0 +1,23 @@
+{
+  "timeZone": "Etc/UTC",
+  "runtimeVersion": "V8",
+  "exceptionLogging": "STACKDRIVER",
+  "dependencies": {
+    "enabledAdvancedServices": [
+      { "userSymbol": "Docs", "serviceId": "docs", "version": "v1" }
+    ]
+  },
+  "oauthScopes": [
+    "https://www.googleapis.com/auth/documents",
+    "https://www.googleapis.com/auth/script.external_request"
+  ],
+  "urlFetchWhitelist": ["https://docs.googleapis.com/"],
+  "addOns": {
+    "common": {
+      "name": "Paste Diff",
+      "logoUrl": "https://www.gstatic.com/images/icons/material/system/2x/rate_review_black_24dp.png",
+      "homepageTrigger": { "runFunction": "onHomepage" }
+    },
+    "docs": {}
+  }
+}
